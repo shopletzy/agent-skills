@@ -15,10 +15,10 @@ Once the user has authorized release of the reviewed package, run strict validat
 shopletzy theme validate --strict
 SLZ_API_ENV=testing shopletzy theme list
 SLZ_API_ENV=testing shopletzy theme create --name my-theme --title "My theme" --private
-SLZ_API_ENV=testing shopletzy theme upload --id THEME_ID --version 1.0.0
-SLZ_API_ENV=testing shopletzy theme publish --id THEME_ID --version 1.0.0
+SLZ_API_ENV=testing shopletzy theme upload --id THEME_ID -v 1.0.0
+SLZ_API_ENV=testing shopletzy theme publish --id THEME_ID -v 1.0.0
 ```
 
-Substitute the actual ID and version. Upload builds from the current source. Versions are immutable, including versions reserved by failed uploads. Use a higher version after correcting a failed upload. Report the environment, theme ID, version, and publication result. Installation and activation require a separate merchant action.
+Substitute the actual ID and version. Use `-v` for the release version with CLI 1.3.3. Upload builds from the current source. Versions are immutable, including versions reserved by failed uploads. Use a higher version after correcting a failed upload. Report the environment, theme ID, version, and publication result. Installation and activation require a separate merchant action.
 
 See [validation, previews, and publishing](https://www.shopletzy.com/docs/documentation/html-themes/release/) for the release checks and troubleshooting.
